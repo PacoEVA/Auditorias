@@ -1,0 +1,14 @@
+C:\Users\LENOVO\source\repos\LoggerText\Auditorias\bin\Debug\net9.0\Auditorias.exe
+C:\Users\LENOVO\source\repos\LoggerText\Auditorias\bin\Debug\net9.0\Auditorias.deps.json
+C:\Users\LENOVO\source\repos\LoggerText\Auditorias\bin\Debug\net9.0\Auditorias.runtimeconfig.json
+C:\Users\LENOVO\source\repos\LoggerText\Auditorias\bin\Debug\net9.0\Auditorias.dll
+C:\Users\LENOVO\source\repos\LoggerText\Auditorias\bin\Debug\net9.0\Auditorias.pdb
+C:\Users\LENOVO\source\repos\LoggerText\Auditorias\obj\Debug\net9.0\Auditorias.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\source\repos\LoggerText\Auditorias\obj\Debug\net9.0\Auditorias.AssemblyInfoInputs.cache
+C:\Users\LENOVO\source\repos\LoggerText\Auditorias\obj\Debug\net9.0\Auditorias.AssemblyInfo.cs
+C:\Users\LENOVO\source\repos\LoggerText\Auditorias\obj\Debug\net9.0\Auditorias.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\source\repos\LoggerText\Auditorias\obj\Debug\net9.0\Auditorias.dll
+C:\Users\LENOVO\source\repos\LoggerText\Auditorias\obj\Debug\net9.0\refint\Auditorias.dll
+C:\Users\LENOVO\source\repos\LoggerText\Auditorias\obj\Debug\net9.0\Auditorias.pdb
+C:\Users\LENOVO\source\repos\LoggerText\Auditorias\obj\Debug\net9.0\Auditorias.genruntimeconfig.cache
+C:\Users\LENOVO\source\repos\LoggerText\Auditorias\obj\Debug\net9.0\ref\Auditorias.dll
